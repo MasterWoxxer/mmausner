@@ -6,6 +6,8 @@ LinkedIn: https://www.linkedin.com/in/matthewmausner (email is on the main page)
 
 Full page: https://mmausner.vercel.app/
 
+CV (PDF): https://mmausner.vercel.app/Matthew_Mausner_CV_2026-12.pdf
+
 ## Portfolio and current projects
 
 - [Full You](https://fullyou-mvp.vercel.app): Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.
