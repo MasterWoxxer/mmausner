@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matthew A. Mausner</title>
+<meta name="description" content="Matthew A. Mausner: CEO / CTO / Head of Product. Entrepreneur, AI research, historian and educator.">
+<meta name="robots" content="noindex">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-readable summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Matthew A. Mausner", "url": "https://mmausner.vercel.app/", "jobTitle": "CEO / CTO / Head of Product", "description": "Entrepreneur, AI researcher, historian and educator.", "sameAs": ["https://www.linkedin.com/in/matthewmausner"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Yale University"}, {"@type": "CollegeOrUniversity", "name": "Bar-Ilan University"}], "knowsLanguage": ["English", "Hebrew", "French", "Spanish"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ebe4d6;--ink:#1d1d1b;--muted:#5f5b52;--line:#cbc1ad;--card:#fffdf8;--accent:#1f4e79;--accent2:#8a5a19}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;background-color:#e8e0cf;background-image:url(../wash.svg),radial-gradient(ellipse 60% 50% at 88% 8%,rgba(84,150,136,.5),transparent 70%),radial-gradient(ellipse 55% 45% at 6% 96%,rgba(78,124,182,.46),transparent 70%),radial-gradient(ellipse 45% 40% at 55% 55%,rgba(128,170,112,.32),transparent 70%),radial-gradient(ellipse 50% 40% at 30% 15%,rgba(240,230,210,.7),transparent 70%);background-size:cover;background-attachment:fixed}
+a{color:var(--accent)}
+.wrap{padding:0 32px}
+header{padding:22px 0 18px;border-bottom:1px solid var(--line)}
+h1{font:700 clamp(30px,3vw,40px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px;letter-spacing:-.02em}
+.role{font-size:17px;color:var(--muted);margin:0 0 20px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:7px 13px;background:rgba(255,253,248,.55);border:1px solid var(--ink);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500;font-size:13.5px}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.layout,.hrow{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:40px}
+.layout{padding-top:32px}
+.hrow{align-items:stretch}
+.namecol h1{margin:0;white-space:nowrap;text-transform:uppercase;font-size:clamp(26px,2.5vw,34px);letter-spacing:.02em}
+.namecol{min-width:0}
+.barright{display:flex;align-items:center;gap:20px}
+.namecol{display:flex;align-items:center}
+.ptitle{flex:1;text-align:center;margin:0;font-size:23px;line-height:1.3;white-space:nowrap;font-style:italic;text-transform:uppercase;letter-spacing:.04em}
+@media(max-width:1300px){.ptitle{font-size:18px}.barright .btn{padding:6px 11px;font-size:12.5px}}
+.barright .links{flex-wrap:nowrap}
+aside{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+aside section:first-of-type h2{margin-top:0}
+.chyron{position:relative;overflow:hidden;background:#0c0d0b;border:1px solid #000;border-radius:4px;margin:0 0 30px;padding:9px 0 7px;box-shadow:inset 0 0 18px rgba(0,0,0,.9),0 2px 6px rgba(0,0,0,.25)}
+.chyron::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 1px,transparent 1px 3px),linear-gradient(90deg,#0c0d0b,transparent 8%,transparent 92%,#0c0d0b)}
+.chyron .track{display:inline-flex;white-space:nowrap;animation:crawl 38s linear infinite;font:900 24px/1 Doto,"VT323",monospace;text-transform:uppercase;color:#ffdc2e;letter-spacing:.06em;text-shadow:0 0 3px rgba(255,214,0,.95),0 0 10px rgba(255,180,0,.6),0 0 22px rgba(255,160,0,.3)}
+.chyron .track span{padding-right:0}
+@keyframes crawl{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.chyron .track{animation:none}}
+.timeline .when,.card .url,.tolink{font-family:"IBM Plex Mono",monospace}
+aside{font-size:15px}
+aside section{padding:0 0 36px}
+h2{font:600 28px/1.2 "Space Grotesk",sans-serif;margin:0 0 12px}
+.lede{color:var(--muted);margin:0 0 16px}
+.profile{padding-left:18px;margin:0}
+.profile li{margin:0 0 12px;font-size:17.5px;line-height:1.55}
+.tolink{margin:6px 0 0;font-weight:500}
+#contact .lede{color:var(--ink);font-size:110%}
+.tolink a{text-decoration:none}
+.full{padding-top:28px;margin-top:20px;border-top:1px solid var(--line)}
+.full .timeline li ul{max-width:110ch;font-size:15px}
+html{scroll-behavior:smooth}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.timeline>li{position:relative;padding:0 0 22px 20px}
+.timeline>li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.timeline .when{font-size:12.5px;color:var(--muted)}
+.timeline strong{font-weight:600}
+.timeline li ul{margin:6px 0 0;padding-left:16px;font-size:14px}
+.timeline li ul li{margin:0 0 4px}
+.plain{padding-left:18px;margin:0}
+.plain li{margin:0 0 6px}
+.plain li.edu,.plain li.edu0{list-style:none;margin-left:-18px;display:flex;gap:10px;align-items:flex-start}
+.plain li.edu img{width:28px;height:28px;object-fit:contain;flex:none;margin-top:1px}
+.card.nolink:hover{transform:none;border-color:#9d917a;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-content:start}
+.card{display:flex;flex-direction:column;background:rgba(255,253,248,.92);border:1.5px solid #9d917a;box-shadow:0 1px 3px rgba(0,0,0,.08);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:#eee}
+.card .body{display:flex;flex-direction:column;flex:1;padding:12px 14px 14px}
+.card h4{font:600 17px/1.25 "Space Grotesk",sans-serif;margin:0 0 5px}
+.card p{margin:0 0 10px;font-size:13px;line-height:1.5;color:var(--muted);flex:1}
+.card .url{font-size:11px;color:var(--accent);word-break:break-all}
+footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(min-width:1800px){.grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
+@media(max-width:1180px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.layout,.hrow{grid-template-columns:1fr}.barright{flex-direction:column-reverse;gap:10px;padding-top:6px}.ptitle{text-align:left}.barright .links{flex-wrap:wrap}.cards{order:-1}.grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hrow">
+    <div class="namecol">
+      <h1>Matthew A. Mausner</h1>
+    </div>
+    <div class="barright">
+      <h2 class="ptitle">Portfolio and current projects</h2>
+      <div class="links">
+        <a class="btn primary" href="https://www.linkedin.com/in/matthewmausner" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:mmausner@gmail.com">mmausner@gmail.com</a>
+        <a class="btn" href="#experience">Experience</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <aside>
+<div class="chyron" role="marquee" aria-label="CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator"><div class="track" aria-hidden="true"><span>CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator&nbsp;&nbsp;★&nbsp;&nbsp;</span><span>CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator&nbsp;&nbsp;★&nbsp;&nbsp;</span><span>CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator&nbsp;&nbsp;★&nbsp;&nbsp;</span><span>CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator&nbsp;&nbsp;★&nbsp;&nbsp;</span></div></div>
+<section id="profile">
+  <h2>Background</h2>
+  <ul class="profile">
+    <li>Founded and led technology companies in survey analytics, renewable energy finance, mental health and education. Raised capital, recruited engineering and operating teams, established boards and developed patented technology.</li>
+    <li>Build database-backed applications from initial product definition through deployment. Earlier enterprise work included securities settlement, compensation reviews and global purchasing systems.</li>
+    <li>Develop curricula, interactive history tools and proposals for academic publishing and peer review. Write policy briefs and long-form strategic analysis on Israel.</li>
+  </ul>
+  <p class="tolink"><a href="#experience">Experience ↓</a></p>
+</section>
+
+
+<section id="education">
+  <div>
+    <div>
+      <h2>Education</h2>
+      <ul class="plain">
+        <li class="edu"><img src="../logos/biu.png" alt="Bar-Ilan University logo" width="28" height="28">Bar-Ilan University: M.A. in History, 2006–2009</li>
+        <li class="edu"><img src="../logos/biu.png" alt="Bar-Ilan University logo" width="28" height="28">Bar-Ilan University: M.A. in Science, Technology and Society, 2004–2006</li>
+        <li class="edu"><span style="width:28px;flex:none"></span>Yeshivat Bat Ayin: Religious Studies, 2002–2005</li>
+        <li class="edu"><img src="../logos/yale.png" alt="Yale University logo" width="28" height="28">Yale University: B.A. in History, 1992–1996</li>
+      </ul>
+    </div>
+    <div style="margin-top:28px">
+      <h2>Languages</h2>
+      <ul class="plain">
+        <li>Native English</li>
+        <li>Fluent Hebrew</li>
+        <li>Semi-fluent French</li>
+        <li>Basic to intermediate conversational Spanish</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Services</h2>
+  <p class="lede">Advising and consulting to companies on product direction, AI implementation, business models, hiring, financing, intellectual property, partnerships and market entry.</p>
+  <p class="lede">Able and licensed to legally work and set up businesses in USA, Israel, UAE.</p>
+  <p><a class="btn primary" href="../Matthew_Mausner_CV_2026-12.pdf" download>Download CV (PDF)</a></p>
+  <div class="links">
+    <a class="btn primary" href="mailto:mmausner@gmail.com">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/matthewmausner" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+  </aside>
+
+  <div class="cards">
+  <div class="grid">
+    <a class="card" href="https://fullyou-mvp.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/fullyou.jpg" alt="Full You screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Full You</h4><p>Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.</p><span class="url">fullyou-mvp.vercel.app</span></div></a>
+    <a class="card" href="https://32-flabors-first-compyler.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/32flavors.jpg" alt="32 Flavors screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>32 Flavors</h4><p>Experimental AI systems and reliability research: model wrappers, an orchestrator and a compiler layer that coordinate multiple models.</p><span class="url">32-flabors-first-compyler.vercel.app</span></div></a>
+    <a class="card" href="https://bsdetector.net" target="_blank" rel="noopener">
+      <img src="../thumbs/bsdetector.jpg" alt="Bullshit Detector screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Bullshit Detector</h4><p>AI-assisted media analysis. Accepts articles, analyzes the author’s rhetoric and reasoning, and stores results for public review.</p><span class="url">bsdetector.net</span></div></a>
+    <a class="card" href="https://digital-wind.co" target="_blank" rel="noopener">
+      <img src="../thumbs/digitalwind.jpg" alt="Digital Wind screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Digital Wind</h4><p>Co-founder and former CEO. A financial platform designed to support a futures market for renewable energy.</p><span class="url">digital-wind.co</span></div></a>
+    <a class="card" href="https://yavin-institute.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/yavin.jpg" alt="Yavin Institute screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Yavin Institute</h4><p>A school combining paired study (hevruta), close reading of core texts and open-ended discussion across history and civilizations.</p><span class="url">yavin-institute.vercel.app</span></div></a>
+    <a class="card" href="https://newjerusalemorg.substack.com/" target="_blank" rel="noopener">
+      <img src="../thumbs/nji.jpg" alt="New Jerusalem Institute screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>New Jerusalem Institute</h4><p>Policy think tank. Long-form arguments about Israel’s strategic and moral priorities, regional policy and broader political questions.</p><span class="url">newjerusalemorg.substack.com</span></div></a>
+    <a class="card" href="https://yavin-institute.vercel.app/njt/" target="_blank" rel="noopener">
+      <img src="../thumbs/njt.jpg" alt="New Jerusalem Talmud screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>New Jerusalem Talmud</h4><p>A nonlinear method for examining questions from multiple intellectual traditions, keeping competing interpretations in view.</p><span class="url">yavin-institute.vercel.app/njt</span></div></a>
+    <a class="card" href="https://yavin-transparent-peer-review.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/tpr.jpg" alt="Transparent Peer Review screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Transparent Peer Review</h4><p>A review system that displays reviewers’ expertise and standpoint and lets readers evaluate reviews along multiple dimensions.</p><span class="url">yavin-transparent-peer-review.vercel.app</span></div></a>
+    <a class="card" href="https://yavin-negative-space.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/negspace.jpg" alt="Negative Space screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Negative Space</h4><p>A repository for null results, failed replications, inconclusive studies and abandoned research.</p><span class="url">yavin-negative-space.vercel.app</span></div></a>
+    <a class="card" href="https://yavin-dark-ages-chronicle.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/darkages.jpg" alt="The Dark Ages Chronicle screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>The Dark Ages Chronicle</h4><p>Meta-analysis, research on scientific practice, documented institutional failures and critiques of entire fields.</p><span class="url">yavin-dark-ages-chronicle.vercel.app</span></div></a>
+    <a class="card" href="https://godseyeviewalpha.lovable.app/" target="_blank" rel="noopener">
+      <img src="../thumbs/godseye.jpg" alt="God’s Eye View screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>God’s Eye View</h4><p>A map-based wiki and historical atlas mapping changes in populations, languages, political power and trade over time.</p><span class="url">godseyeviewalpha.lovable.app</span></div></a>
+    <a class="card" href="https://mini-city-dare.vercel.app" target="_blank" rel="noopener">
+      <img src="../thumbs/minicity.jpg" alt="Competitive Billionaire Sustainable Mini City Building screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Competitive Billionaire Sustainable Mini City Building</h4><p>A dare: billionaires competing to build sustainable mini cities, the cities of the future.</p><span class="url">mini-city-dare.vercel.app</span></div></a>
+    <a class="card" href="https://hold-my-place-sample.mmausner.chatgpt.site/" target="_blank" rel="noopener">
+      <img src="../thumbs/holdmyplace.jpg" alt="Hold My Place screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Hold My Place</h4><p>A sabbatical service to coordinate leave, work handovers, housing, travel and destination arrangements for people taking an extended break.</p><span class="url">hold-my-place-sample.mmausner.chatgpt.site</span></div></a>
+    <a class="card" href="https://tree-of-life-workshop.mmausner.chatgpt.site/" target="_blank" rel="noopener">
+      <img src="../thumbs/treeoflife.jpg" alt="Tree of Life Workshop screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Tree of Life Workshop</h4><p>Advanced workshop for men on their journey.</p><span class="url">tree-of-life-workshop.mmausner.chatgpt.site</span></div></a>
+    <a class="card" href="https://twizsolutions.vercel.app/" target="_blank" rel="noopener">
+      <img src="../thumbs/twiz.jpg" alt="Twiz Solutions LLC screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Twiz Solutions LLC</h4><p>Business services including invoicing, payments, bookkeeping.</p><span class="url">twizsolutions.vercel.app</span></div></a>
+    <div class="card nolink">
+      <img src="../thumbs/thaimassage.jpg" alt="Thai yoga massage" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Thai Yoga Massage</h4><p>Trained and certified in Thai massage. Individual sessions, including through service exchanges.</p></div></div>
+    <div class="card nolink">
+      <img src="../thumbs/sushiness.jpg" alt="Sushi platters" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Sushiness</h4><p>Pop-up restaurant. The best sushi in Jerusalem.</p></div></div>
+    <a class="card" href="https://israelwins.com" target="_blank" rel="noopener">
+      <img src="../thumbs/israelwins.jpg" alt="Israel Wins screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Israel Wins</h4><p>A project for large-scale impact on Israel’s resilience in the future, including donation and investment.</p><span class="url">israelwins.com</span></div></a>
+    <a class="card" href="https://soldier-aid-hub.replit.app/" target="_blank" rel="noopener">
+      <img src="../thumbs/soldier.jpg" alt="Soldier Dashboard screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Soldier Dashboard</h4><p>Connects soldiers with mental health resources. An early proof of concept for Full You’s provider and client workflows.</p><span class="url">soldier-aid-hub.replit.app</span></div></a>
+  </div>
+  </div>
+</div>
+
+<div class="wrap full">
+<section id="experience">
+  <h2>Experience</h2>
+  
+  <ul class="timeline">
+    <li><span class="when">2024–present · Israel and United States</span><br><strong>Israel Wins</strong> · Alevy Family Foundation initiative
+      <ul><li>Coordinated an upgrade to IDF drone capabilities and established a drone training and development base.</li><li>Worked on an initiative that provided more than $30 million in donations and in-kind support and invested more than $10 million in strategic industries.</li><li>Connected donors, soldiers, therapists, business leaders and technical teams to identify needs and organize support.</li><li>Built Soldier Dashboard to connect soldiers with mental health resources and developed Bullshit Detector for media analysis.</li><li>Prepared strategic and policy analyses for senior government officials.</li></ul></li>
+    <li><span class="when">2022–2026 · Israel and United States</span><br><strong>Digital Wind</strong> · Co-founder and former CEO
+      <ul><li>Developed a financial platform designed to support a futures market for renewable energy.</li><li>Designed rules for pooling energy and cash liquidity across participants. Used game theory to examine incentives, portfolio effects and conditions for a Nash equilibrium.</li><li>Recruited and led the founding engineering, finance and product teams.</li><li>Raised initial capital, secured non-dilutive research grants and bootstrapped early product development. Filed a patent application covering core technology.</li></ul></li>
+    <li><span class="when">2021–2022 · Israel</span><br><strong>BSharp</strong> · CEO and co-founder
+      <ul><li>Led development of a prototype that combined machine learning with analysis of musical features to support mental health assessment.</li><li>Designed diagnostic workflows and follow-up interventions. Raised initial capital and recruited the engineering and research team.</li></ul></li>
+    <li><span class="when">2019–2020 · Hong Kong and Israel</span><br><strong>Accellu</strong> · Co-founder and VP of Product
+      <ul><li>Designed a platform matching university-level educators with students. Defined user flows and technical specifications, directed engineering and planned early pilots.</li><li>Conceived Transparent Degree, a system for issuing encrypted, verifiable academic credentials.</li></ul></li>
+    <li><span class="when">2017–2018 · Zug, Switzerland</span><br><strong>Vault (USDV)</strong> · VP of Product, founding team
+      <ul><li>Led product strategy, naming, branding and market launch planning for a gold-backed cryptocurrency pegged to fiat currency.</li><li>Built and managed engineering and legal teams across jurisdictions. Directed exchange integrations and partnerships with international gold and finance companies.</li><li>Prepared plans for an initial coin offering and developed the project’s regulatory positioning.</li></ul></li>
+    <li><span class="when">2012–2018 · Cambridge, Massachusetts and Jerusalem</span><br><strong>Woxxer, Inc.</strong> · Founder and CEO
+      <ul><li>Invented, patented and built a multidimensional rating method for surveys, assessments and analytics.</li><li>Defined product requirements and business rules for collecting, storing and comparing ratings in a Heroku-hosted application.</li><li>Raised capital, hired and managed a technical and operations team of more than 10 people, and established the corporate structure and board.</li><li>Delivered deployments for BMW, Yale, MIT, Check Point and clients in politics, healthcare and enterprise services. Established operations across the US, Europe and Asia.</li></ul></li>
+    <li><span class="when">2009–2012 · Florida and Israel</span><br><strong>Green Smoke</strong> · Strategic consultant
+      <ul><li>Developed launch, marketing and fundraising plans. Supported rapid growth ahead of the company’s $110 million exit.</li></ul></li>
+    <li><span class="when">2007–2008 · Lausanne, Switzerland</span><br><strong>Philip Morris International</strong> · Strategic consultant
+      <ul><li>Developed strategic communications and branding programs for Eastern European markets.</li></ul></li>
+    <li><span class="when">2003 · New York</span><br><strong>Goldman Sachs</strong> · Consultant and project manager
+      <ul><li>Designed and implemented a 360-degree performance review system used to determine more than $100 million in annual compensation.</li><li>Managed an engineering team and developed department-specific models for evaluating qualitative feedback.</li></ul></li>
+    <li><span class="when">1997–1999 · New York</span><br><strong>Depository Trust Company</strong> · Business analyst and project manager
+      <ul><li>Managed development and deployment of TradeSuite as part of a migration of major exchange settlement systems.</li><li>Oversaw systems for the immobilization of $14 trillion in global securities. Coordinated technical teams and business departments.</li></ul></li>
+    <li><span class="when">1996–1997 · New York</span><br><strong>Tigris Microsystems</strong> · Consultant
+      <ul><li>Helped build a global spending database for Bristol-Myers Squibb covering $15 billion in budgets and supporting more than $700 million in savings.</li><li>Automated vendor relations systems for Eli Lilly and Nabisco.</li></ul></li>
+  </ul>
+</section>
+</div>
+
+<footer><div class="wrap">© 2026 Matthew A. Mausner<br><small>Photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Classical_Thai_Massage_at_Tara_Angkor_Hotel_(5918685202).jpg">Thai massage</a>, <a href="https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg">sushi platter</a>, <a href="https://commons.wikimedia.org/wiki/File:Sushi_plate_(%E7%9B%9B%E3%82%8A%E5%90%88%E3%82%8F%E3%81%9B).jpg">sushi plate</a>.</small></div></footer>
+</body>
+</html>
