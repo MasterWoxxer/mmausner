@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matthew A. Mausner</title>
-<meta name="description" content="Matthew A. Mausner: CEO / COO / Head of Product. Software development, AI research, history and education.">
+<meta name="description" content="Matthew A. Mausner: CEO / CTO / Head of Product. Software development, AI research, history and education.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f3ec;--ink:#1d1d1b;--muted:#5f5b52;--line:#ddd6c8;--card:#fffdf8;--accent:#1f4e79;--accent2:#8a5a19}
+:root{--bg:#ebe4d6;--ink:#1d1d1b;--muted:#5f5b52;--line:#cbc1ad;--card:#fffdf8;--accent:#1f4e79;--accent2:#8a5a19}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
 a{color:var(--accent)}
@@ -27,7 +27,12 @@ aside section{padding:0 0 36px}
 h2{font:600 28px/1.2 "EB Garamond",serif;margin:0 0 12px}
 .lede{color:var(--muted);margin:0 0 16px}
 .profile{padding-left:18px;margin:0}
-.profile li{margin:0 0 10px}
+.profile li{margin:0 0 12px;font-size:17.5px;line-height:1.55}
+.tolink{margin:6px 0 0;font-weight:500}
+.tolink a{text-decoration:none}
+.full{padding-top:28px;margin-top:20px;border-top:1px solid var(--line)}
+.full .timeline li ul{max-width:110ch;font-size:15px}
+html{scroll-behavior:smooth}
 .timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
 .timeline>li{position:relative;padding:0 0 22px 20px}
 .timeline>li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
@@ -38,7 +43,7 @@ h2{font:600 28px/1.2 "EB Garamond",serif;margin:0 0 12px}
 .plain{padding-left:18px;margin:0}
 .plain li{margin:0 0 6px}
 .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-content:start}
-.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.card{display:flex;flex-direction:column;background:var(--card);border:1.5px solid #9d917a;box-shadow:0 1px 3px rgba(0,0,0,.08);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
 .card:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 6px 20px rgba(0,0,0,.07)}
 .card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:#eee}
 .card .body{display:flex;flex-direction:column;flex:1;padding:12px 14px 14px}
@@ -48,17 +53,18 @@ h2{font:600 28px/1.2 "EB Garamond",serif;margin:0 0 12px}
 footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media(min-width:1800px){.grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 @media(max-width:1180px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:860px){.layout{grid-template-columns:1fr}.grid{order:-1;grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.cards{order:-1}.grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <h1>Matthew A. Mausner</h1>
-    <p class="role">CEO / COO / Head of Product · Software development · AI research · History and education</p>
+    <p class="role">CEO / CTO / Head of Product · Software development · AI research · History and education</p>
     <div class="links">
       <a class="btn primary" href="https://www.linkedin.com/in/matthewmausner" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="mailto:mmausner@gmail.com">mmausner@gmail.com</a>
+      <a class="btn" href="#experience">Experience</a>
     </div>
   </div>
 </header>
@@ -66,42 +72,15 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 <div class="wrap layout">
   <aside>
 <section id="profile">
-  <h2>Profile</h2>
+  <h2>Background</h2>
   <ul class="profile">
     <li>Founded and led technology companies in survey analytics, renewable energy finance, mental health and education. Raised capital, recruited engineering and operating teams, established boards and developed patented technology.</li>
     <li>Build database-backed applications from initial product definition through deployment. Earlier enterprise work included securities settlement, compensation reviews and global purchasing systems.</li>
     <li>Develop curricula, interactive history tools and proposals for academic publishing and peer review. Write policy briefs and long-form strategic analysis on Israel.</li>
   </ul>
+  <p class="tolink"><a href="#experience">Experience ↓</a></p>
 </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  
-  <ul class="timeline">
-    <li><span class="when">2024–present · Israel and United States</span><br><strong>Israel Wins</strong> · Alevy Family Foundation initiative
-      <ul><li>Coordinated an upgrade to IDF drone capabilities and established a drone training and development base.</li><li>Worked on an initiative that provided more than $30 million in donations and in-kind support and invested more than $10 million in strategic industries.</li><li>Connected donors, soldiers, therapists, business leaders and technical teams to identify needs and organize support.</li><li>Built Soldier Dashboard to connect soldiers with mental health resources and developed Bullshit Detector for media analysis.</li><li>Prepared strategic and policy analyses for senior government officials.</li></ul></li>
-    <li><span class="when">2022–2026 · Israel and United States</span><br><strong>Digital Wind</strong> · Co-founder and former CEO
-      <ul><li>Developed a financial platform designed to support a futures market for renewable energy.</li><li>Designed rules for pooling energy and cash liquidity across participants. Used game theory to examine incentives, portfolio effects and conditions for a Nash equilibrium.</li><li>Recruited and led the founding engineering, finance and product teams.</li><li>Raised initial capital, secured non-dilutive research grants and bootstrapped early product development. Filed a patent application covering core technology.</li></ul></li>
-    <li><span class="when">2021–2022 · Israel</span><br><strong>BSharp</strong> · CEO and co-founder
-      <ul><li>Led development of a prototype that combined machine learning with analysis of musical features to support mental health assessment.</li><li>Designed diagnostic workflows and follow-up interventions. Raised initial capital and recruited the engineering and research team.</li></ul></li>
-    <li><span class="when">2019–2020 · Hong Kong and Israel</span><br><strong>Accellu</strong> · Co-founder and VP of Product
-      <ul><li>Designed a platform matching university-level educators with students. Defined user flows and technical specifications, directed engineering and planned early pilots.</li><li>Conceived Transparent Degree, a system for issuing encrypted, verifiable academic credentials.</li></ul></li>
-    <li><span class="when">2017–2018 · Zug, Switzerland</span><br><strong>Vault (USDV)</strong> · VP of Product, founding team
-      <ul><li>Led product strategy, naming, branding and market launch planning for a gold-backed cryptocurrency pegged to fiat currency.</li><li>Built and managed engineering and legal teams across jurisdictions. Directed exchange integrations and partnerships with international gold and finance companies.</li><li>Prepared plans for an initial coin offering and developed the project’s regulatory positioning.</li></ul></li>
-    <li><span class="when">2012–2018 · Cambridge, Massachusetts and Jerusalem</span><br><strong>Woxxer, Inc.</strong> · Founder and CEO
-      <ul><li>Invented, patented and built a multidimensional rating method for surveys, assessments and analytics.</li><li>Defined product requirements and business rules for collecting, storing and comparing ratings in a Heroku-hosted application.</li><li>Raised capital, hired and managed a technical and operations team of more than 10 people, and established the corporate structure and board.</li><li>Delivered deployments for BMW, Yale, MIT, Check Point and clients in politics, healthcare and enterprise services. Established operations across the US, Europe and Asia.</li></ul></li>
-    <li><span class="when">2009–2012 · Florida and Israel</span><br><strong>Green Smoke</strong> · Strategic consultant
-      <ul><li>Developed launch, marketing and fundraising plans. Supported rapid growth ahead of the company’s $110 million exit.</li></ul></li>
-    <li><span class="when">2007–2008 · Lausanne, Switzerland</span><br><strong>Philip Morris International</strong> · Strategic consultant
-      <ul><li>Developed strategic communications and branding programs for Eastern European markets.</li></ul></li>
-    <li><span class="when">2003 · New York</span><br><strong>Goldman Sachs</strong> · Consultant and project manager
-      <ul><li>Designed and implemented a 360-degree performance review system used to determine more than $100 million in annual compensation.</li><li>Managed an engineering team and developed department-specific models for evaluating qualitative feedback.</li></ul></li>
-    <li><span class="when">1997–1999 · New York</span><br><strong>Depository Trust Company</strong> · Business analyst and project manager
-      <ul><li>Managed development and deployment of TradeSuite as part of a migration of major exchange settlement systems.</li><li>Oversaw systems for the immobilization of $14 trillion in global securities. Coordinated technical teams and business departments.</li></ul></li>
-    <li><span class="when">1996–1997 · New York</span><br><strong>Tigris Microsystems</strong> · Consultant
-      <ul><li>Helped build a global spending database for Bristol-Myers Squibb covering $15 billion in budgets and supporting more than $700 million in savings.</li><li>Automated vendor relations systems for Eli Lilly and Nabisco.</li></ul></li>
-  </ul>
-</section>
 
 <section id="education">
   <div>
@@ -136,6 +115,8 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 </section>
   </aside>
 
+  <div class="cards">
+  <h2>Portfolio and current projects</h2>
   <div class="grid">
     <a class="card" href="https://fullyou-mvp.vercel.app" target="_blank" rel="noopener">
       <img src="thumbs/fullyou.jpg" alt="Full You screenshot" loading="lazy" width="640" height="400">
@@ -171,14 +152,17 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
       <img src="thumbs/godseye.jpg" alt="God’s Eye View screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>God’s Eye View</h4><p>An interactive historical atlas mapping changes in populations, languages, political power and trade over time.</p><span class="url">godseyeviewalpha.lovable.app</span></div></a>
     <a class="card" href="https://mini-city-dare.vercel.app" target="_blank" rel="noopener">
-      <img src="thumbs/minicity.jpg" alt="Mini City Building screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>Mini City Building</h4><p>A dare: billionaires competing to build sustainable mini cities, the cities of the future.</p><span class="url">mini-city-dare.vercel.app</span></div></a>
+      <img src="thumbs/minicity.jpg" alt="Competitive Billionaire Sustainable Mini City Building screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Competitive Billionaire Sustainable Mini City Building</h4><p>A dare: billionaires competing to build sustainable mini cities, the cities of the future.</p><span class="url">mini-city-dare.vercel.app</span></div></a>
     <a class="card" href="https://hold-my-place-sample.mmausner.chatgpt.site/" target="_blank" rel="noopener">
       <img src="thumbs/holdmyplace.jpg" alt="Hold My Place screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Hold My Place</h4><p>A sabbatical service to coordinate leave, work handovers, housing, travel and destination arrangements for people taking an extended break.</p><span class="url">hold-my-place-sample.mmausner.chatgpt.site</span></div></a>
     <a class="card" href="https://tree-of-life-workshop.mmausner.chatgpt.site/" target="_blank" rel="noopener">
       <img src="thumbs/treeoflife.jpg" alt="Tree of Life Workshop screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Tree of Life Workshop</h4><p>Advanced workshop for men on their journey.</p><span class="url">tree-of-life-workshop.mmausner.chatgpt.site</span></div></a>
+    <a class="card" href="https://twizsolutions.vercel.app/" target="_blank" rel="noopener">
+      <img src="thumbs/twiz.jpg" alt="Twiz Solutions LLC screenshot" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Twiz Solutions LLC</h4><p>Business services including invoicing, payments, bookkeeping.</p><span class="url">twizsolutions.vercel.app</span></div></a>
     <a class="card" href="https://israelwins.com" target="_blank" rel="noopener">
       <img src="thumbs/israelwins.jpg" alt="Israel Wins screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Israel Wins</h4><p>Alevy Family Foundation initiative: more than $30 million in donations and in-kind support, and more than $10 million invested in strategic industries.</p><span class="url">israelwins.com</span></div></a>
@@ -192,6 +176,38 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
       <img src="thumbs/soldier.jpg" alt="Soldier Dashboard screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Soldier Dashboard</h4><p>Connects soldiers with mental health resources. An early proof of concept for Full You’s provider and client workflows.</p><span class="url">soldier-aid-hub.replit.app</span></div></a>
   </div>
+  </div>
+</div>
+
+<div class="wrap full">
+<section id="experience">
+  <h2>Experience</h2>
+  
+  <ul class="timeline">
+    <li><span class="when">2024–present · Israel and United States</span><br><strong>Israel Wins</strong> · Alevy Family Foundation initiative
+      <ul><li>Coordinated an upgrade to IDF drone capabilities and established a drone training and development base.</li><li>Worked on an initiative that provided more than $30 million in donations and in-kind support and invested more than $10 million in strategic industries.</li><li>Connected donors, soldiers, therapists, business leaders and technical teams to identify needs and organize support.</li><li>Built Soldier Dashboard to connect soldiers with mental health resources and developed Bullshit Detector for media analysis.</li><li>Prepared strategic and policy analyses for senior government officials.</li></ul></li>
+    <li><span class="when">2022–2026 · Israel and United States</span><br><strong>Digital Wind</strong> · Co-founder and former CEO
+      <ul><li>Developed a financial platform designed to support a futures market for renewable energy.</li><li>Designed rules for pooling energy and cash liquidity across participants. Used game theory to examine incentives, portfolio effects and conditions for a Nash equilibrium.</li><li>Recruited and led the founding engineering, finance and product teams.</li><li>Raised initial capital, secured non-dilutive research grants and bootstrapped early product development. Filed a patent application covering core technology.</li></ul></li>
+    <li><span class="when">2021–2022 · Israel</span><br><strong>BSharp</strong> · CEO and co-founder
+      <ul><li>Led development of a prototype that combined machine learning with analysis of musical features to support mental health assessment.</li><li>Designed diagnostic workflows and follow-up interventions. Raised initial capital and recruited the engineering and research team.</li></ul></li>
+    <li><span class="when">2019–2020 · Hong Kong and Israel</span><br><strong>Accellu</strong> · Co-founder and VP of Product
+      <ul><li>Designed a platform matching university-level educators with students. Defined user flows and technical specifications, directed engineering and planned early pilots.</li><li>Conceived Transparent Degree, a system for issuing encrypted, verifiable academic credentials.</li></ul></li>
+    <li><span class="when">2017–2018 · Zug, Switzerland</span><br><strong>Vault (USDV)</strong> · VP of Product, founding team
+      <ul><li>Led product strategy, naming, branding and market launch planning for a gold-backed cryptocurrency pegged to fiat currency.</li><li>Built and managed engineering and legal teams across jurisdictions. Directed exchange integrations and partnerships with international gold and finance companies.</li><li>Prepared plans for an initial coin offering and developed the project’s regulatory positioning.</li></ul></li>
+    <li><span class="when">2012–2018 · Cambridge, Massachusetts and Jerusalem</span><br><strong>Woxxer, Inc.</strong> · Founder and CEO
+      <ul><li>Invented, patented and built a multidimensional rating method for surveys, assessments and analytics.</li><li>Defined product requirements and business rules for collecting, storing and comparing ratings in a Heroku-hosted application.</li><li>Raised capital, hired and managed a technical and operations team of more than 10 people, and established the corporate structure and board.</li><li>Delivered deployments for BMW, Yale, MIT, Check Point and clients in politics, healthcare and enterprise services. Established operations across the US, Europe and Asia.</li></ul></li>
+    <li><span class="when">2009–2012 · Florida and Israel</span><br><strong>Green Smoke</strong> · Strategic consultant
+      <ul><li>Developed launch, marketing and fundraising plans. Supported rapid growth ahead of the company’s $110 million exit.</li></ul></li>
+    <li><span class="when">2007–2008 · Lausanne, Switzerland</span><br><strong>Philip Morris International</strong> · Strategic consultant
+      <ul><li>Developed strategic communications and branding programs for Eastern European markets.</li></ul></li>
+    <li><span class="when">2003 · New York</span><br><strong>Goldman Sachs</strong> · Consultant and project manager
+      <ul><li>Designed and implemented a 360-degree performance review system used to determine more than $100 million in annual compensation.</li><li>Managed an engineering team and developed department-specific models for evaluating qualitative feedback.</li></ul></li>
+    <li><span class="when">1997–1999 · New York</span><br><strong>Depository Trust Company</strong> · Business analyst and project manager
+      <ul><li>Managed development and deployment of TradeSuite as part of a migration of major exchange settlement systems.</li><li>Oversaw systems for the immobilization of $14 trillion in global securities. Coordinated technical teams and business departments.</li></ul></li>
+    <li><span class="when">1996–1997 · New York</span><br><strong>Tigris Microsystems</strong> · Consultant
+      <ul><li>Helped build a global spending database for Bristol-Myers Squibb covering $15 billion in budgets and supporting more than $700 million in savings.</li><li>Automated vendor relations systems for Eli Lilly and Nabisco.</li></ul></li>
+  </ul>
+</section>
 </div>
 
 <footer><div class="wrap">© 2026 Matthew A. Mausner</div></footer>
