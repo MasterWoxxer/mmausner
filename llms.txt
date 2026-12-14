@@ -1,0 +1,50 @@
+# Matthew A. Mausner
+
+> CEO / CTO / Head of Product · Entrepreneur · AI research · Historian and Educator. Founder of technology companies in survey analytics, renewable energy finance, mental health and education. Builds database-backed and AI applications; develops curricula and policy analysis on Israel.
+
+LinkedIn: https://www.linkedin.com/in/matthewmausner (email is on the main page)
+
+Full page: https://mmausner.vercel.app/
+
+## Portfolio and current projects
+
+- Full You: Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.
+- [32 Flavors](https://32-flabors-first-compyler.vercel.app): Experimental AI systems and reliability research: model wrappers, an orchestrator and a compiler layer that coordinate multiple models.
+- [Bullshit Detector](https://bsdetector.net): AI-assisted media analysis. Accepts articles, analyzes the author’s rhetoric and reasoning, and stores results for public review.
+- [Digital Wind](https://digital-wind.co): Co-founder and former CEO. A financial platform designed to support a futures market for renewable energy.
+- [Yavin Institute](https://yavin-institute.vercel.app): A school combining paired study (hevruta), close reading of core texts and open-ended discussion across history and civilizations.
+- [New Jerusalem Institute](https://newjerusalemorg.substack.com/): Policy think tank. Long-form arguments about Israel’s strategic and moral priorities, regional policy and broader political questions.
+- [New Jerusalem Talmud](https://yavin-institute.vercel.app/njt/): A nonlinear method for examining questions from multiple intellectual traditions, keeping competing interpretations in view.
+- [Transparent Peer Review](https://yavin-transparent-peer-review.vercel.app): A review system that displays reviewers’ expertise and standpoint and lets readers evaluate reviews along multiple dimensions.
+- [Negative Space](https://yavin-negative-space.vercel.app): A repository for null results, failed replications, inconclusive studies and abandoned research.
+- [The Dark Ages Chronicle](https://yavin-dark-ages-chronicle.vercel.app): Meta-analysis, research on scientific practice, documented institutional failures and critiques of entire fields.
+- [God’s Eye View](https://godseyeviewalpha.lovable.app/): A map-based wiki and historical atlas mapping changes in populations, languages, political power and trade over time.
+- [Competitive Billionaire Sustainable Mini City Building](https://mini-city-dare.vercel.app): A dare: billionaires competing to build sustainable mini cities, the cities of the future.
+- [Hold My Place](https://hold-my-place-sample.mmausner.chatgpt.site/): A sabbatical service to coordinate leave, work handovers, housing, travel and destination arrangements for people taking an extended break.
+- [Tree of Life Workshop](https://tree-of-life-workshop.mmausner.chatgpt.site/): Advanced workshop for men on their journey.
+- [Twiz Solutions LLC](https://twizsolutions.vercel.app/): Business services including invoicing, payments, bookkeeping.
+- Thai Yoga Massage: Trained and certified in Thai massage. Individual sessions, including through service exchanges.
+- Sushiness: Pop-up restaurant. The best sushi in Jerusalem.
+- [Israel Wins](https://israelwins.com): A project for large-scale impact on Israel’s resilience in the future, including donation and investment.
+- [Soldier Dashboard](https://soldier-aid-hub.replit.app/): Connects soldiers with mental health resources. An early proof of concept for Full You’s provider and client workflows.
+
+## Services
+
+Advising and consulting to companies on product direction, AI implementation, business models, hiring, financing, intellectual property, partnerships and market entry.
+
+## Experience (summary)
+
+- Israel Wins (2024–present)
+- Digital Wind, co-founder and former CEO (2022–2026)
+- BSharp, CEO and co-founder (2021–2022)
+- Accellu, co-founder and VP of Product (2019–2020)
+- Vault (USDV), VP of Product (2017–2018)
+- Woxxer, Inc., founder and CEO (2012–2018)
+- Earlier: Green Smoke, Philip Morris International, Goldman Sachs, Depository Trust Company, Tigris Microsystems
+
+## Education
+
+- Bar-Ilan University: M.A. in History, 2006–2009
+- Bar-Ilan University: M.A. in Science, Technology and Society, 2004–2006
+- Yeshivat Bat Ayin: Religious Studies, 2002–2005
+- Yale University: B.A. in History, 1992–1996
