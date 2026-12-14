@@ -8,7 +8,7 @@ Full page: https://mmausner.vercel.app/
 
 ## Portfolio and current projects
 
-- Full You: Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.
+- [Full You](https://fullyou-mvp.vercel.app): Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.
 - [32 Flavors](https://32-flabors-first-compyler.vercel.app): Experimental AI systems and reliability research: model wrappers, an orchestrator and a compiler layer that coordinate multiple models.
 - [Bullshit Detector](https://bsdetector.net): AI-assisted media analysis. Accepts articles, analyzes the author’s rhetoric and reasoning, and stores results for public review.
 - [Digital Wind](https://digital-wind.co): Co-founder and former CEO. A financial platform designed to support a futures market for renewable energy.
