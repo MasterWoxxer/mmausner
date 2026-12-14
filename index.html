@@ -42,6 +42,9 @@ html{scroll-behavior:smooth}
 .timeline li ul li{margin:0 0 4px}
 .plain{padding-left:18px;margin:0}
 .plain li{margin:0 0 6px}
+.plain li.edu,.plain li.edu0{list-style:none;margin-left:-18px;display:flex;gap:10px;align-items:flex-start}
+.plain li.edu img{width:28px;height:28px;object-fit:contain;flex:none;margin-top:1px}
+.card.nolink:hover{transform:none;border-color:#9d917a;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-content:start}
 .card{display:flex;flex-direction:column;background:var(--card);border:1.5px solid #9d917a;box-shadow:0 1px 3px rgba(0,0,0,.08);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
 .card:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 6px 20px rgba(0,0,0,.07)}
@@ -87,17 +90,17 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
     <div>
       <h2>Education</h2>
       <ul class="plain">
-        <li>Bar-Ilan University: M.A. in History, 2008–2009</li>
-        <li>Bar-Ilan University: M.A. in Science, Technology and Society, 2004–2006</li>
-        <li>Yeshivat Bat Ayin: Religious Studies, 2002–2005</li>
-        <li>Yale University: B.A. in History, 1992–1996</li>
+        <li class="edu"><img src="logos/biu.png" alt="Bar-Ilan University logo" width="28" height="28">Bar-Ilan University: M.A. in History, 2006–2009</li>
+        <li class="edu"><img src="logos/biu.png" alt="Bar-Ilan University logo" width="28" height="28">Bar-Ilan University: M.A. in Science, Technology and Society, 2004–2006</li>
+        <li class="edu"><span style="width:28px;flex:none"></span>Yeshivat Bat Ayin: Religious Studies, 2002–2005</li>
+        <li class="edu"><img src="logos/yale.png" alt="Yale University logo" width="28" height="28">Yale University: B.A. in History, 1992–1996</li>
       </ul>
     </div>
     <div style="margin-top:28px">
       <h2>Languages</h2>
       <ul class="plain">
         <li>Native English</li>
-        <li>Upper-intermediate Hebrew</li>
+        <li>Fluent Hebrew</li>
         <li>Semi-fluent French</li>
         <li>Basic to intermediate conversational Spanish</li>
       </ul>
@@ -107,7 +110,7 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 
 <section id="contact">
   <h2>Contact</h2>
-  <p class="lede">Advising founders and executives on product direction, business models, hiring, financing, intellectual property, partnerships and market entry.</p>
+  <p class="lede">Advising and consulting to companies on product direction, business models, hiring, financing, intellectual property, partnerships and market entry.</p>
   <div class="links">
     <a class="btn primary" href="mailto:mmausner@gmail.com">Email</a>
     <a class="btn" href="https://www.linkedin.com/in/matthewmausner" target="_blank" rel="noopener">LinkedIn</a>
@@ -135,7 +138,7 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
       <div class="body"><h4>Yavin Institute</h4><p>A school combining paired study (hevruta), close reading of core texts and open-ended discussion across history and civilizations.</p><span class="url">yavin-institute.vercel.app</span></div></a>
     <a class="card" href="https://newjerusalemorg.substack.com/" target="_blank" rel="noopener">
       <img src="thumbs/nji.jpg" alt="New Jerusalem Institute screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>New Jerusalem Institute</h4><p>Long-form arguments about Israel’s strategic and moral priorities, regional policy and broader political questions, published on Substack.</p><span class="url">newjerusalemorg.substack.com</span></div></a>
+      <div class="body"><h4>New Jerusalem Institute</h4><p>Policy think tank. Long-form arguments about Israel’s strategic and moral priorities, regional policy and broader political questions.</p><span class="url">newjerusalemorg.substack.com</span></div></a>
     <a class="card" href="https://yavin-institute.vercel.app/njt/" target="_blank" rel="noopener">
       <img src="thumbs/njt.jpg" alt="New Jerusalem Talmud screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>New Jerusalem Talmud</h4><p>A nonlinear method for examining questions from multiple intellectual traditions, keeping competing interpretations in view.</p><span class="url">yavin-institute.vercel.app/njt</span></div></a>
@@ -150,7 +153,7 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
       <div class="body"><h4>The Dark Ages Chronicle</h4><p>Meta-analysis, research on scientific practice, documented institutional failures and critiques of entire fields.</p><span class="url">yavin-dark-ages-chronicle.vercel.app</span></div></a>
     <a class="card" href="https://godseyeviewalpha.lovable.app/" target="_blank" rel="noopener">
       <img src="thumbs/godseye.jpg" alt="God’s Eye View screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>God’s Eye View</h4><p>An interactive historical atlas mapping changes in populations, languages, political power and trade over time.</p><span class="url">godseyeviewalpha.lovable.app</span></div></a>
+      <div class="body"><h4>God’s Eye View</h4><p>A map-based wiki and historical atlas mapping changes in populations, languages, political power and trade over time.</p><span class="url">godseyeviewalpha.lovable.app</span></div></a>
     <a class="card" href="https://mini-city-dare.vercel.app" target="_blank" rel="noopener">
       <img src="thumbs/minicity.jpg" alt="Competitive Billionaire Sustainable Mini City Building screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Competitive Billionaire Sustainable Mini City Building</h4><p>A dare: billionaires competing to build sustainable mini cities, the cities of the future.</p><span class="url">mini-city-dare.vercel.app</span></div></a>
@@ -163,15 +166,15 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
     <a class="card" href="https://twizsolutions.vercel.app/" target="_blank" rel="noopener">
       <img src="thumbs/twiz.jpg" alt="Twiz Solutions LLC screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Twiz Solutions LLC</h4><p>Business services including invoicing, payments, bookkeeping.</p><span class="url">twizsolutions.vercel.app</span></div></a>
+    <div class="card nolink">
+      <img src="thumbs/thaimassage.jpg" alt="Thai yoga massage" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Thai Yoga Massage</h4><p>Trained and certified in Thai massage. Individual sessions, including through service exchanges.</p></div></div>
+    <div class="card nolink">
+      <img src="thumbs/sushiness.jpg" alt="Sushi platters" loading="lazy" width="640" height="400">
+      <div class="body"><h4>Sushiness</h4><p>Pop-up restaurant. The best sushi in Jerusalem.</p></div></div>
     <a class="card" href="https://israelwins.com" target="_blank" rel="noopener">
       <img src="thumbs/israelwins.jpg" alt="Israel Wins screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>Israel Wins</h4><p>Alevy Family Foundation initiative: more than $30 million in donations and in-kind support, and more than $10 million invested in strategic industries.</p><span class="url">israelwins.com</span></div></a>
-    <a class="card" href="https://israel-ascendant.vercel.app/impact" target="_blank" rel="noopener">
-      <img src="thumbs/impact.jpg" alt="Israel Wins: Impact screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>Israel Wins: Impact</h4><p>What the initiative has done: drone capabilities, a training and development base, and support for soldiers and families.</p><span class="url">israel-ascendant.vercel.app/impact</span></div></a>
-    <a class="card" href="https://israel-ascendant.vercel.app/invest" target="_blank" rel="noopener">
-      <img src="thumbs/invest.jpg" alt="Israel Wins: Invest screenshot" loading="lazy" width="640" height="400">
-      <div class="body"><h4>Israel Wins: Invest</h4><p>Investment in strategic Israeli industries.</p><span class="url">israel-ascendant.vercel.app/invest</span></div></a>
+      <div class="body"><h4>Israel Wins</h4><p>A project for large-scale impact on Israel’s resilience in the future, including donation and investment.</p><span class="url">israelwins.com</span></div></a>
     <a class="card" href="https://soldier-aid-hub.replit.app/" target="_blank" rel="noopener">
       <img src="thumbs/soldier.jpg" alt="Soldier Dashboard screenshot" loading="lazy" width="640" height="400">
       <div class="body"><h4>Soldier Dashboard</h4><p>Connects soldiers with mental health resources. An early proof of concept for Full You’s provider and client workflows.</p><span class="url">soldier-aid-hub.replit.app</span></div></a>
@@ -210,6 +213,6 @@ footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 </section>
 </div>
 
-<footer><div class="wrap">© 2026 Matthew A. Mausner</div></footer>
+<footer><div class="wrap">© 2026 Matthew A. Mausner<br><small>Photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Classical_Thai_Massage_at_Tara_Angkor_Hotel_(5918685202).jpg">Thai massage</a>, <a href="https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg">sushi platter</a>, <a href="https://commons.wikimedia.org/wiki/File:Sushi_plate_(%E7%9B%9B%E3%82%8A%E5%90%88%E3%82%8F%E3%81%9B).jpg">sushi plate</a>.</small></div></footer>
 </body>
 </html>
