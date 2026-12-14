@@ -14,7 +14,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;background-color:#e8e0cf;background-image:url(wash.svg),radial-gradient(ellipse 60% 50% at 88% 8%,rgba(84,150,136,.5),transparent 70%),radial-gradient(ellipse 55% 45% at 6% 96%,rgba(78,124,182,.46),transparent 70%),radial-gradient(ellipse 45% 40% at 55% 55%,rgba(128,170,112,.32),transparent 70%),radial-gradient(ellipse 50% 40% at 30% 15%,rgba(240,230,210,.7),transparent 70%);background-size:cover;background-attachment:fixed}
 a{color:var(--accent)}
 .wrap{padding:0 32px}
-header{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+header{padding:40px 0 22px;border-bottom:1px solid var(--line)}
 h1{font:700 clamp(36px,5vw,54px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px;letter-spacing:-.02em}
 .role{font-size:17px;color:var(--muted);margin:0 0 20px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
@@ -24,7 +24,11 @@ h1{font:700 clamp(36px,5vw,54px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px
 .layout,.hrow{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:40px}
 .layout{padding-top:32px}
 .hrow{align-items:end}
-.ptitle{text-align:center;margin:0;font-size:30px}
+.ptitle{text-align:center;margin:0;font-size:30px;grid-column:2;grid-row:1}
+.toprow{display:flex;align-items:center;flex-wrap:wrap;gap:14px 32px;margin-bottom:14px}
+.toprow h1{margin:0}
+.hrow .role{grid-column:1/-1;grid-row:1;margin:0;font-size:14px;font-weight:600;color:#111;letter-spacing:.01em;align-self:end;padding-bottom:5px}
+@media(max-width:1320px){.hrow .role{grid-column:1}}
 aside{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 aside h2{margin-top:-4px}
 .timeline .when,.card .url,.tolink{font-family:"IBM Plex Mono",monospace}
@@ -62,20 +66,22 @@ html{scroll-behavior:smooth}
 footer{margin-top:40px;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media(min-width:1800px){.grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 @media(max-width:1180px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:860px){.layout,.hrow{grid-template-columns:1fr}.ptitle{text-align:left;margin-top:18px}.cards{order:-1}.grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+@media(max-width:860px){.layout,.hrow{grid-template-columns:1fr}.ptitle{text-align:left;margin-top:18px;grid-column:1;grid-row:2}.cards{order:-1}.grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
+    <div class="toprow">
     <h1>Matthew A. Mausner</h1>
-    <p class="role">CEO / CTO / Head of Product · Software development · AI research · History and education</p>
-    <div class="hrow">
     <div class="links">
       <a class="btn primary" href="https://www.linkedin.com/in/matthewmausner" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="mailto:mmausner@gmail.com">mmausner@gmail.com</a>
       <a class="btn" href="#experience">Experience</a>
     </div>
+    </div>
+    <div class="hrow">
+    <p class="role">CEO / CTO / Head of Product · Software development · AI research · History and education</p>
     <h2 class="ptitle">Portfolio and current projects</h2>
     </div>
   </div>
