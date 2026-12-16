@@ -8,7 +8,7 @@ Full page: https://mmausner.vercel.app/
 
 CV (PDF): https://mmausner.vercel.app/Matthew_Mausner_CV_2026-12.pdf
 
-## Portfolio and current projects
+## Portfolio and current ventures
 
 - [Full You](https://fullyou-mvp.vercel.app): Mental health and self-assessment. Lets individuals record changes over time and control which information they share with a therapist or coach.
 - [32 Flavors](https://32-flabors-first-compyler.vercel.app): Experimental AI systems and reliability research: model wrappers, an orchestrator and a compiler layer that coordinate multiple models.
